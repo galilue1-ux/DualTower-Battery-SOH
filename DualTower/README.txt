@@ -1,0 +1,1 @@
+The raw CALCE CS2 dataset used in this study can be downloaded from the official CALCE Battery Research Group website
